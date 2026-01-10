@@ -1,0 +1,20 @@
+/* i want to make the nav bar horizontal */
+.navbar {
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;  
+    justify-content: space-around;    /* ← THIS makes the links horizontal */
+    gap: 20px;          /* space between links */
+    margin: 0;
+    padding: 0;
+    color:black
+}
+
+/* no underline under links */
+a {
+  text-decoration: none;
+}
