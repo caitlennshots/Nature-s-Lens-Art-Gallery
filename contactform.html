@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ArtGallery.css" />
+            <title>Contact Form</title>
+</head>
+<body>
+        <!-- script for header with logo and navbar -->
+    <div id="header"></div>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+<!-- contact form -->
+    <section class="contact-section">
+  <h2>Contact Me</h2>
+  <p>Have a question or want to connect? I’d love to hear from you.</p>
+
+ <form action="https://formspree.io/f/mpqdlvpl" method="POST" class="contact-form">
+  <label for="name">Your Name</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Your Email</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="message">Message</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+
+  <button type="submit">Send Message</button>
+</form>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ArtGallery.css" />
+    <title>Gallery</title>
+</head>
+<body>
+    <!-- script for header with logo and navbar -->
+    <div id="header"></div>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+<!--  art gallery-->
+    <h1>Art Gallery</h1>
+
+    <div class="photo-grid">
+        <img src="0B4FCF2F-A120-4C51-89D1-880220765050.JPEG">
+        <img src="6C30343A-E55D-445B-BEC8-A8C8F90B9F4A.JPEG">
+        <img src="9374CECA-2D40-491B-8562-6E213AFBE01D.JPEG">
+        <img src="D2F26966-C646-40ED-8377-C63CA5B63E35.JPEG">
+        <img src="BCAD7923-99B4-41A1-AD6F-385AF3632D71.JPEG">
+        
+    </div>
+</body>
+</html>

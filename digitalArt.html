@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ArtGallery.css" />
+    <title>Digital Art</title>
+</head>
+<body>
+        <!-- script for header with logo and navbar -->
+ <div id="header"></div>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+<!-- Digital Art Gallery -->
+ <div class="digital-heading">
+     <h1>Digital Art</h1>
+ </div>
+    <div class="photo-grid">
+        <img src="IMG_1250.PNG">
+        <img src="Galaxy.JPEG">
+        <img src="IMG_2743.JPEG">
+        <img src="IMG_3054.JPEG">
+        <img src="IMG_4761.JPEG">
+        
+    </div>
+    
+</body>
+</html>
