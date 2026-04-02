@@ -162,10 +162,20 @@ a {
 
 .art-item img {
   width: 100%;
-  height: 300px;
+  height: auto;
+  max-height: 350px;
   object-fit: cover;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+/* gives gallery soft moderd "lift" effect */
+.art-item {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.art-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
 }
 
 .art-caption {
@@ -204,4 +214,19 @@ a {
   border-radius: 4px;
   opacity: 0.7;
 }
+/* add media queries */
+@media (max-width: 600px) {
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .art-item img {
+    max-height: 250px;
+  }
+
+  .intro-box {
+    padding: 30px 20px;
+  }
+}
+
 
